@@ -1,0 +1,7 @@
+.sp-admin { display: grid; gap: 40px; padding-block: 32px 64px; align-items: start; }
+.sp-admin label { display: grid; gap: 4px; margin-bottom: 14px; font-weight: 700; }
+.sp-admin input, .sp-admin select, .sp-admin textarea { width: 100%; padding: 10px 12px; font: inherit; font-weight: 400; color: var(--ink); background: #fff; border: 1px solid var(--line); border-radius: 4px; }
+.sp-row { display: flex; align-items: center; gap: 4px; padding-block: 12px; border-top: 1px solid var(--line); }
+.sp-row > span { flex: 1; font-weight: 700; }
+.sp-row button:disabled { opacity: .4; cursor: not-allowed; }
+@media (min-width: 900px) { .sp-admin { grid-template-columns: 1fr 1fr; } }

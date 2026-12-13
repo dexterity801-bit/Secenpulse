@@ -1,0 +1,10 @@
+.st-footer { align-items: flex-start !important; gap: 40px !important; }
+.st-footer > div { flex: 2 1 260px; }
+.st-footer > div p { margin-top: 12px; max-width: 40ch; opacity: .7; }
+.st-footer nav { flex: 1 1 140px; display: grid; gap: 8px; align-content: start; }
+.st-footer h3 { font-size: 1.1rem; color: var(--gold, #e8b64c); }
+.st-footer a:hover { text-decoration: underline; }
+.st-footer small { border-top: 1px solid #ffffff22; padding-top: 16px; }
+.st-about { max-width: 720px; padding-block: 48px 72px; font-size: 1.15rem; }
+.st-about h2 { margin-top: 32px; scroll-margin-top: 90px; }
+.st-about a { text-decoration: underline; }
